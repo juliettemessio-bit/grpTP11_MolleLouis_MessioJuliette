@@ -37,10 +37,12 @@ public class System_hospitalier {
         
         return "requête analysée";
     }
+//lors de l'appel de cette fonction, les données sont analysées et elle nous renvoie "requete analysee"
 
     private String comparerDonnes() {
         
         return "Cluster trouvé";
     }
+//Comparer données est une requete qui permet de comparer les données du fichier et qui cherche les potentiels cluster
 
 }
